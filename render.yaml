@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: youtube-watch-together
+    env: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_VERSION
+        value: 18.x
+    plan: free
+    autoDeploy: true
